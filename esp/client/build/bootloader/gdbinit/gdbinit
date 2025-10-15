@@ -1,0 +1,2 @@
+source /project/tcp_caesar_project/esp/client/build/bootloader/gdbinit/symbols
+source /project/tcp_caesar_project/esp/client/build/bootloader/gdbinit/connect

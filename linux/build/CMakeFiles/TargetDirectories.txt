@@ -1,0 +1,4 @@
+/home/luis-angel/Documents/tcp_caesar_project/linux/build/CMakeFiles/tcp_server.dir
+/home/luis-angel/Documents/tcp_caesar_project/linux/build/CMakeFiles/tcp_client.dir
+/home/luis-angel/Documents/tcp_caesar_project/linux/build/CMakeFiles/edit_cache.dir
+/home/luis-angel/Documents/tcp_caesar_project/linux/build/CMakeFiles/rebuild_cache.dir
